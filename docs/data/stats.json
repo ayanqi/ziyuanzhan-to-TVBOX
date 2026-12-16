@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16 16:40:13",
+  "timestamp": "2026-12-16 23:44:30",
   "overview": {
     "total": 74,
     "alive": 62,
@@ -7,10 +7,10 @@
     "onlineRate": 83.8
   },
   "responseTime": {
-    "avg": 712.3,
-    "min": 74.26,
-    "max": 5558.0,
-    "median": 490.64
+    "avg": 559.3,
+    "min": 85.46,
+    "max": 1478.77,
+    "median": 528.52
   },
   "ratingDistribution": {
     "4.5-5.0": 11,
