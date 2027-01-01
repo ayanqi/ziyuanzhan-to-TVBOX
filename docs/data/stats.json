@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01 05:15:30",
+  "timestamp": "2027-01-01 14:28:02",
   "overview": {
     "total": 74,
     "alive": 62,
@@ -7,10 +7,10 @@
     "onlineRate": 83.8
   },
   "responseTime": {
-    "avg": 601.5,
-    "min": 86.04,
-    "max": 3732.8,
-    "median": 439.85
+    "avg": 675.4,
+    "min": 77.59,
+    "max": 2406.86,
+    "median": 583.05
   },
   "ratingDistribution": {
     "4.5-5.0": 11,
